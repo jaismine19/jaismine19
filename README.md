@@ -36,4 +36,4 @@ Stock data (CSIS 4260): storing, analyzing, and predicting next-day closing pric
 ## 📫 Let's connect
 
 - GitHub: [@jaismine19](https://github.com/jaismine19)
-- LinkedIn: <!-- add your LinkedIn profile link here, e.g. [LinkedIn](https://www.linkedin.com/in/your-profile) -->
+- LinkedIn: [Jaismine Kaur](https://www.linkedin.com/in/jaismine-kaur-592047450/)
